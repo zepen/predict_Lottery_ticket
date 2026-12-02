@@ -6,7 +6,7 @@
 [简体中文](README.md) | English
 
 > **Online Training & Prediction:** <https://www.ai-spinach.xyz>  
-> **Customer Service:** Group 1 `246714623`, Group 2 `980203303`
+> **Customer Service:** Group `246714623`
 
 ## 📖 Introduction
 
