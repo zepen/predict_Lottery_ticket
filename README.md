@@ -4,7 +4,7 @@
 
 简体中文 | [English](README.en.md) | 
 
-> **在线训练预测：** <https://www.ai-spinach.xyz>  
+> **在线训练预测：** <https://ai-spinachlab.com/>  
 > **联系客服：** QQ群: `246714623`
 
 ## 📖 项目简介
@@ -64,6 +64,9 @@
     预测结果将打印在控制台。
 
 ## 📝 更新日志
+
+* 网站域名更新为: https://ai-spinachlab.com
+
 * 新增七乐彩、七星彩支持（参数 qlc、qxc）
 
 * 爬虫因风控改用 curl_cffi，Python 需升级至 3.11
