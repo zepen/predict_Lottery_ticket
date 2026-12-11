@@ -1,10 +1,10 @@
 # AI 彩票号码预测
 
-<img src="img/logo.png" alt="项目 Logo" width="80">
+[//]: # (<img src="img/logo.png" alt="项目 Logo" width="80">)
 
 简体中文 | [English](README.en.md) | 
 
-> **在线训练预测：** <https://ai-spinachlab.com/>  
+> **在线训练预测：** <https://ai-spinach.xyz/>  
 > **联系客服：** QQ群: `246714623`
 
 ## 📖 项目简介
@@ -64,8 +64,6 @@
     预测结果将打印在控制台。
 
 ## 📝 更新日志
-
-* 网站域名更新为: https://ai-spinachlab.com
 
 * 新增七乐彩、七星彩支持（参数 qlc、qxc）
 
